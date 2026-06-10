@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exm 3</title>
+    <link rel="stylesheet" href="../css/eje1.css">
+</head>
+<body>
+    <div class="banner">
+    <img src="../img/descarga (1).webp" alt="">
+    </div>
+<div class="contenido ">
+        <section>
+            <h2>danzas</h2>
+            <form >
+                
+                        <div class="formulario">
+                            <label for="nombre">Tu nombre:</label>
+                            <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+                            <label for="danza">¿Cuál es tu danza favorita?</label>
+                            <select id="danza">
+                                <option value="">Selecciona una opción</option>
+                                <option value="morenada">Morenada</option>
+                                <option value="diablada">Diablada</option>
+                                <option value="caporales">Caporales</option>
+                                <option value="kullawada">Kullawada</option>
+                                <option value="otro">Otra</option>
+                            </select>
+
+                            <label for="comentario">¿Por qué te gusta?</label>
+                            <textarea id="comentario" rows="3" placeholder="Escribe tu opinión..."></textarea>
+
+                            <button onclick="enviarFormulario()">Enviar Respuesta</button>
+
+                            <div id="resultado"></div>
+                        </div>
+            </form>
+            <script src="../js/js1.js"></script>
+        </section>
+    </div>
+
+    <div class="contenedor">
+        <nav class="menu">
+            <h2>MENÚ</h2>
+            <ul>
+                <li><a href="../index.html" onclick="mostrarContenido('bienvenida')">Bienvenida</a></li>
+                <li><a href="../pags/pag1.html" onclick="mostrarContenido('historia')">Historia</a></li>
+                <li><a href="../pags/pag2.html" onclick="mostrarContenido('personajes')">Personajes</a></li>
+                <li><a href="../pags/pag3.html" onclick="mostrarContenido('platos')">Platos típicos</a></li>
+                <li><a href="../pags/pag4.html" onclick="mostrarContenido('danzas')">Danzas</a></li>
+            </ul>
+        </nav>
+</body>
+</html>
